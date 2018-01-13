@@ -1,0 +1,1 @@
+Diskussion on how should the data be stored in the DB.
